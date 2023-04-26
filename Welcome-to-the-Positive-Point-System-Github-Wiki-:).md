@@ -7,12 +7,12 @@
 ***
 
 # Meet the Team
-* Nithya, who brings creativity and out-of-the-box thinking to the table. She originated our point system idea and will continue to contribute innovative ideas throughout the project.
+* Nithya Nalluri, who brings creativity and out-of-the-box thinking to the table. She originated our point system idea and will continue to contribute innovative ideas throughout the project.
 
-* Joni's research abilities are invaluable in finding the most relevant and unique data sets to ensure our study is done thoroughly. Her interest in traveling also motivates us to highlight which municipalities in New Jersey are most energy efficient.
+* Joni Van Saders's research abilities are invaluable in finding the most relevant and unique data sets to ensure our study is done thoroughly. Her interest in traveling also motivates us to highlight which municipalities in New Jersey are most energy efficient.
 
-* Dom's experience in Python coding will be a significant asset as our back-end developer. His expertise in reading CSV and Excel files into Python will help keep our project organized and on track.
+* Dom Lamastra experience in Python coding will be a significant asset as our back-end developer. His expertise in reading CSV and Excel files into Python will help keep our project organized and on track.
 
-* Andrew, whose experience with Flask and ReactJS will be instrumental in creating a user-friendly interface. The data we find can be overwhelming, but Andrew's background will help us present it in a way that is easy to navigate and understand.
+* Andrew Paige, whose experience with Flask and ReactJS will be instrumental in creating a user-friendly interface. The data we find can be overwhelming, but Andrew's background will help us present it in a way that is easy to navigate and understand.
 
 Our team is made up of individuals with a diverse range of talents, skills, and experiences. We believe that this diversity will help us create a platform that truly serves the needs of many. Together, our team is passionate about using data to drive positive change, and we are committed to making a significant impact through our platform. 
