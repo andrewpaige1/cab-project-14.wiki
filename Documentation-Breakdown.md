@@ -1,5 +1,5 @@
 ## Link to our project documents
-* https://drive.google.com/file/d/1QeYlMO9XQ3RQaiEd-BkATAERJqdx9uhj/view?usp=sharing
+* https://github.com/TCNJ-degoodj/cab-project-14/tree/main/documentation
 
 ### What to expect in our documentation folder
 * images folder => All the images for our website's GUI
